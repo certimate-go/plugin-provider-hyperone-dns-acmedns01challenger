@@ -1,0 +1,8 @@
+{
+  "plugin.hyperone-dns.name": "HyperOne",
+  "plugin.hyperone-dns.description": "ACME DNS-01 via HyperOne.",
+  "plugin.hyperone-dns.config.passportLocation": "Allows to pass custom passport file location (default ~/.h1/passport.json)",
+  "plugin.hyperone-dns.config.apiUrl": "Allows to pass custom API Endpoint to be used in the challenge (default https://api.hyperone.com/v2)",
+  "plugin.hyperone-dns.config.locationId": "Specifies location (region) to be used in API calls. (default pl-waw-1)",
+  "plugin.hyperone-dns.config.httpTimeout": "API request timeout in seconds"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "hyperone-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "passportLocation",
+        "valueType": "text",
+        "labelKey": "plugin.hyperone-dns.config.passportLocation"
+      },
+      {
+        "name": "apiUrl",
+        "valueType": "text",
+        "labelKey": "plugin.hyperone-dns.config.apiUrl"
+      },
+      {
+        "name": "locationId",
+        "valueType": "text",
+        "labelKey": "plugin.hyperone-dns.config.locationId"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.hyperone-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

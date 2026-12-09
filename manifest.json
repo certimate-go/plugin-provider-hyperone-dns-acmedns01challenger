@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "hyperone-dns",
+  "access_provider_type": "hyperone-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "hyperone-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.hyperone-dns.name",
+  "description": "ACME DNS-01 via HyperOne."
+}

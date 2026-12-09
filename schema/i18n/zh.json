@@ -1,0 +1,8 @@
+{
+  "plugin.hyperone-dns.name": "HyperOne",
+  "plugin.hyperone-dns.description": "通过 HyperOne 完成 ACME DNS-01 验证。",
+  "plugin.hyperone-dns.config.passportLocation": "通行证 位置",
+  "plugin.hyperone-dns.config.apiUrl": "API URL",
+  "plugin.hyperone-dns.config.locationId": "位置 ID",
+  "plugin.hyperone-dns.config.httpTimeout": "HTTP 超时"
+}
